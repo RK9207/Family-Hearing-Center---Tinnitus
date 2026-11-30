@@ -21,7 +21,7 @@ The approved theme is **local tinnitus evaluation and care in Flower Mound**. Ca
 
 - **H1.** Name tinnitus care and make the Flower Mound location unmistakable in the headline or adjacent location line. Take an evaluation-first angle. At headline or subhead level, give visitors a clear reason to book an evaluation.
 - **Hero supporting copy.** Briefly recognize ringing or buzzing, name the audiologist-led evaluation, and explain that the clinic discusses the results and next steps. Keep TRT in the care section unless ad copy later calls for a different emphasis and the strategy is revisited.
-- **Offer and CTA.** Use **Book Appointment** to open the supplied booking widget. Continue the same language in the dialog and the closing section. Use **Call Us (817) 994-4084** when there is room, with a concise **Call** label in the mobile bar. The inline form has its own request label.
+- **Offer and CTA.** Use **Book Appointment** to open the supplied booking widget. Continue the same language in the dialog and the closing section. Use **Call Us (817) 997-4084** when there is room, with a concise **Call** label in the mobile bar. The inline form has its own request label.
 - **Trust cue.** Show a verified Google rating and count and provide an accessible label. An authentic clinic or provider image signals who and where the care comes from.
 
 ## Headline and supporting-copy hierarchy

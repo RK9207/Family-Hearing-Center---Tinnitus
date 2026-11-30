@@ -11,7 +11,7 @@
 | # | Finding | Impact | Action needed |
 |---|---|---|---|
 | 1 | **The client website has no dedicated tinnitus page.** The sitemap lists only Home, About Us, Hearing Aids, Assistive Listening Devices, Hearing Tests, Custom Earmolds, Contact Us, and Privacy Policy. Tinnitus evidence is scattered across provider bios, the homepage, meta descriptions, and hearing-test symptom lists. | Tinnitus-specific copy (process, technology, outcomes) is thinly sourced. High risk of inventing claims. | Build the page around what IS verified (TRT-certified audiologist, diagnostic hearing evaluation, personalized plans). Request client-approved tinnitus service details (see §10). |
-| 2 | **Phone number mismatch.** Brief: **(817) 994-4084**. Every page of the client site (header, footer, contact page) and the NPI registry: **(817) 997-4084**. A July 2026 sponsored article uses a third number, 817-783-9916. | Wrong number = lost calls. 994 may be a campaign tracking number or a one-digit typo. | **Confirm with Ads team / CSM before build.** If 994 is a tracking number, use it consistently; do not mix with 997. |
+| 2 | **Confirmed Flower Mound phone number: (817) 997-4084.** The project owner confirmed the number, which matches the clinic website. | Visitors can call the Flower Mound office directly. | Use this number for the displayed text and every click-to-call link on the landing page. |
 | 3 | **Provider-to-location mapping is not stated.** The two providers tied to tinnitus therapy (Dr. Cristina Reddy, Dr. Rachel Frederick) are not assigned to Flower Mound or Roanoke anywhere on the site. | Cannot claim "TRT available at our Flower Mound office" as verified fact. | Confirm which tinnitus-trained provider(s) see patients at Flower Mound. |
 | 4 | **GHL form embed uses `inline-` iframe ID prefix** (`inline-We5C6Wk3loKV4pUwY0Kp`) with `data-height="415"`. | Standard OnspirePulse convention: `formEmbed-` prefix prevents the GHL autoscroll bug; 415px may clip the submit button. | Treat the ID-prefix change as a "technically necessary" modification; verify rendered height. Load `form_embed.js` once. |
 | 5 | **Homepage team photo filename is `ChatGPT-Image-Jun-2-2026-11_25_25-PM.jpg`.** | Appears AI-generated or AI-edited. Presenting it as an authentic clinic/team photo is a trust and accuracy risk in healthcare marketing. | Do not use as "real team photo" without client confirmation. Prefer individual headshots. |
@@ -181,8 +181,7 @@ The site documents the **hearing evaluation** process; it does not document a ti
 | Item | Detail | Source |
 |---|---|---|
 | Address | 4491 Long Prairie Rd #400, Flower Mound, TX 75028 | SITE S2/S8; BRIEF |
-| Phone (site) | (817) 997-4084 — header reads "Call Us or Text Us Today!" | SITE S2 |
-| Phone (brief / campaign) | **(817) 994-4084** — ⚠️ mismatch, confirm | BRIEF |
+| Phone | **(817) 997-4084** — header reads "Call Us or Text Us Today!" | SITE S2; BRIEF; project owner confirmation |
 | Fax | 817-333-1190 | SITE S2 |
 | Hours | Mon–Fri 9:00 AM–5:00 PM; Saturday open only the first Saturday of the month; Sunday closed | SITE S2/S8 |
 | Hours conflicts | Directory sites list 9–4:30 and Sat 9–12 | 3P-DIRECTORY — ❌ ignore, site is authoritative |
@@ -369,7 +368,7 @@ Answers below are **source facts only**, not final copy. Per house rule, final F
 | [NOT PROVIDED] | Sound sensitivity help [INFERRED] | Dr. Reddy treats hyperacusis & misophonia [S3] | Secondary intent — mention, don't headline |
 | [NOT PROVIDED] | Whether hearing aids help tinnitus [INFERRED] | Hearing aids available; personalized fitting [S5] | ❌ No site claim linking aids to tinnitus relief |
 | [NOT PROVIDED] | Trust / proof before booking [INFERRED] | 632 Google reviews (5-star widget); AuD credentials; ENT background [S2, S3] | Rating decimal pending screenshots |
-| [NOT PROVIDED] | Convenient local appointment [INFERRED] | Flower Mound address, hours, booking widget, call/text [S2, S8] | Campaign phone mismatch |
+| [NOT PROVIDED] | Convenient local appointment [INFERRED] | Flower Mound address, hours, booking widget, call/text [S2, S8] | Flower Mound phone confirmed |
 | [NOT PROVIDED] | Sudden ringing with hearing change — urgency [INFERRED] | Clinic coordinated urgent ENT care in testimonial [T1] | Sponsored source; medical-urgency wording needs approval |
 | [NOT PROVIDED] | Offer/price [INFERRED] | — | ❌ No offer, price, or insurance info supplied |
 
@@ -379,7 +378,7 @@ Answers below are **source facts only**, not final copy. Per house rule, final F
 ### Search Intent & Message-Match Summary (for Codex)
 - **Strongest intent [INFERRED]:** local, problem-aware visitors in/near Flower Mound with ringing or buzzing in their ears who want to find out why and what can be done, and want a credible clinic to book with.
 - **Best supporting evidence:** (1) TRT-certified audiologist who also treats hyperacusis/misophonia; (2) comprehensive, painless 30–60 min evaluation with same-visit results; (3) Doctors of Audiology team + owner's ENT background + physician coordination; (4) 632 Google reviews; (5) Flower Mound address with booking widget.
-- **Conflicts:** phone number (994 vs 997); provider-location unknown; "since 2015" and CCC-A only in third-party sources; Scott O'Leary experience figure inconsistent (25 vs 30+ years).
+- **Conflicts:** provider-location unknown; "since 2015" and CCC-A only in third-party sources; Scott O'Leary experience figure inconsistent (25 vs 30+ years).
 - **Unanswered:** actual keywords and ad promise; tinnitus evaluation steps; TRT program description; tinnitus device options; pricing/insurance; offer.
 - **Guardrail:** Message-match the *problem* (ringing in the ears) and the *next step* (evaluation with an experienced audiology team in Flower Mound). Do not message-match an outcome ("relief," "stop the ringing") as a promise; if used, frame as goal/support language and get client approval.
 
@@ -388,30 +387,29 @@ Answers below are **source facts only**, not final copy. Per house rule, final F
 ## 10. MISSING INFORMATION (cannot be verified from available sources)
 
 **Blocking / high priority**
-1. Correct phone number for the page: (817) 994-4084 (brief) vs (817) 997-4084 (site). Also whether the campaign number accepts texts (site advertises "Call or Text" on 997).
-2. Which tinnitus-trained providers (Dr. Reddy, Dr. Frederick) practice at the Flower Mound location, and on which days.
-3. Client-approved description of tinnitus services: what a tinnitus evaluation includes, what TRT involves at this clinic (sessions, duration, devices), and acceptable outcome/expectation language.
-4. Keywords, ad groups, ad headlines/descriptions, and any promoted offer (all [NOT PROVIDED]).
-5. Google rating value and review count from the user-supplied screenshots (site shows 632; decimal rating not displayed).
+1. Which tinnitus-trained providers (Dr. Reddy, Dr. Frederick) practice at the Flower Mound location, and on which days.
+2. Client-approved description of tinnitus services: what a tinnitus evaluation includes, what TRT involves at this clinic (sessions, duration, devices), and acceptable outcome/expectation language.
+3. Keywords, ad groups, ad headlines/descriptions, and any promoted offer (all [NOT PROVIDED]).
+4. Google rating value and review count from the user-supplied screenshots (site shows 632; decimal rating not displayed).
 
 **Important**
-6. Whether hearing aids with tinnitus features / sound generators are offered (site does not say).
-7. Pricing, insurance accepted, payment/financing options.
-8. Whether a referral is required.
-9. Whether children with tinnitus are seen.
-10. Years in business on record ("since 2015" is from a sponsored article only).
-11. Dr. Liberio's CCC-A for on-page display (NPI registry only) and any professional association memberships.
-12. Scott O'Leary's correct years-of-experience figure.
-13. Hearing-aid brands carried ("Brands We Work With" carousel not readable).
-14. Authentic clinic photography (exterior, lobby, test booth) — none on site; GBP photos needed.
-15. Confirmation that the homepage team photo (ChatGPT-named file) is not AI-generated if it's to be used.
-16. The verbatim Google source of the T1 tinnitus testimonial.
+5. Whether hearing aids with tinnitus features / sound generators are offered (site does not say).
+6. Pricing, insurance accepted, payment/financing options.
+7. Whether a referral is required.
+8. Whether children with tinnitus are seen.
+9. Years in business on record ("since 2015" is from a sponsored article only).
+10. Dr. Liberio's CCC-A for on-page display (NPI registry only) and any professional association memberships.
+11. Scott O'Leary's correct years-of-experience figure.
+12. Hearing-aid brands carried ("Brands We Work With" carousel not readable).
+13. Authentic clinic photography (exterior, lobby, test booth) — none on site; GBP photos needed.
+14. Confirmation that the homepage team photo (ChatGPT-named file) is not AI-generated if it's to be used.
+15. The verbatim Google source of the T1 tinnitus testimonial.
 
 **Nice to have**
-17. Parking / building access details for 4491 Long Prairie Rd.
-18. Brand supporting colors, button style, border-radius conventions.
-19. Whether the "first Saturday of the month" schedule is still current.
-20. Content of the homepage elocallink video.
+16. Parking / building access details for 4491 Long Prairie Rd.
+17. Brand supporting colors, button style, border-radius conventions.
+18. Whether the "first Saturday of the month" schedule is still current.
+19. Content of the homepage elocallink video.
 
 ---
 

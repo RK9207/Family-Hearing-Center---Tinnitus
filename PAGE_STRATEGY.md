@@ -6,7 +6,7 @@
 
 ## Objective and audience
 
-Convert visitors seeking local help for tinnitus into booked appointments at the Flower Mound office. The primary action, **Book Appointment**, opens the supplied booking widget in a dialog. Calling **(817) 994-4084** is the secondary contact action. The separate request form lets visitors ask the clinic to follow up and should be labeled accordingly.
+Convert visitors seeking local help for tinnitus into booked appointments at the Flower Mound office. The primary action, **Book Appointment**, opens the supplied booking widget in a dialog. Calling **(817) 997-4084** is the secondary contact action. The separate request form lets visitors ask the clinic to follow up and should be labeled accordingly.
 
 The likely visitor hears ringing, buzzing, or a similar sound and is deciding whom to see. They need to know the practice handles tinnitus, what happens during the appointment, what they may learn, and how to get started. The page should acknowledge the daily impact briefly, then make the next step feel manageable. The visit promise is a hearing evaluation, a discussion of results during the appointment, and guidance on next steps. TRT is an option whose suitability can be discussed with an audiologist.
 
